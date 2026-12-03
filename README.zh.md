@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td width="220" align="center" valign="top">
+<td width="220" align="center" valign="middle">
   <img src="./avatar.jpg" width="180" alt="Ryder Sun avatar" />
   <br />
   <br />
