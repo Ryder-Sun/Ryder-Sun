@@ -55,7 +55,7 @@ Most of my work sits across `Python`, `TypeScript`, and `Dart`, with a bias towa
 <tr>
 <td width="50%">
 
-#### 🧩 [Meldwork](https://github.com/Ryder-MHumble/Meldwork) `⭐ 1519`
+#### 🧩 [Meldwork](https://github.com/Ryder-MHumble/Meldwork) `⭐ 1520`
 > Local-first desktop workspace for persistent multi-agent work, native CLI sessions, and controlled collaboration.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
@@ -84,7 +84,7 @@ Most of my work sits across `Python`, `TypeScript`, and `Dart`, with a bias towa
 </td>
 <td width="50%">
 
-#### 🎓 [Scholars-System](https://github.com/Ryder-MHumble/Scholars-System) `⭐ 11`
+#### 🎓 [Scholars-System](https://github.com/Ryder-MHumble/Scholars-System) `⭐ 12`
 > Academic intelligence platform — knowledge graph-powered scholar profiling and talent discovery.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
